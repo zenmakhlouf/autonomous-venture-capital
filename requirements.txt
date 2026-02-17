@@ -1,0 +1,7 @@
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+pydantic>=2,<3
+crewai>=0.108,<1
+httpx>=0.27,<1
+python-dotenv>=1,<2
+requests>=2.31,<3
